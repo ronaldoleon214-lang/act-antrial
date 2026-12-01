@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACT Career Intelligence | ANTRIAL</title>
+  <meta name="description" content="Sistema de Career Intelligence (Método RUTA + CV Maestro) para dirigir tu transición profesional con criterio, sin inventar logros." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Transparent Header -> Crisp Paper on Scroll -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="ANTRIAL ACT">
+        <span class="brand__name">ANTRIAL</span>
+        <span class="brand__tag">ACT · Career Intelligence</span>
+      </a>
+
+      <nav class="nav" aria-label="Principal">
+        <a href="#diagnostico">Comparativa</a>
+        <a href="#ruta">Método RUTA</a>
+        <a href="#simulador">Simulador</a>
+        <a href="#casos">Casos</a>
+        <a href="#planes">Planes</a>
+      </nav>
+
+      <a href="#planes" class="btn btn--gold btn--sm header__cta">Comenzar con ACT</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menú" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#diagnostico">Comparativa</a>
+      <a href="#ruta">Método RUTA</a>
+      <a href="#simulador">Simulador</a>
+      <a href="#casos">Casos</a>
+      <a href="#planes">Planes</a>
+      <a href="#planes" class="btn btn--gold" style="margin-top: 12px;">Comenzar con ACT</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================================================================
+         FULL-BLEED CINEMATIC HERO
+         ================================================================== -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__content">
+          <span class="hero__eyebrow">ACT CAREER INTELLIGENCE · BETA PRIVADA</span>
+          <h1 class="hero__title font-display">
+            Deja de mandar 200 CVs al vacío. Dirige tu transición con criterio.
+          </h1>
+          <p class="hero__lead">
+            Evalúa qué vacantes valen tu tiempo, construye candidaturas dirigidas sobre tu <strong>CV Maestro</strong> sin inventar logros y negocia mejores ofertas dentro de un solo sistema.
+          </p>
+          <div class="hero__actions">
+            <a href="#planes" class="btn btn--gold">Asegurar mi acceso →</a>
+            <a href="#simulador" class="btn btn--ghost-light">Probar simulador de rol</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__bar">
+        <div class="container hero__bar-grid">
+          <div class="bar-stat">
+            <div class="bar-stat__val">3.4×</div>
+            <div class="bar-stat__label">Más entrevistas calificadas frente a envío masivo</div>
+          </div>
+          <div class="bar-stat">
+            <div class="bar-stat__val">+22%</div>
+            <div class="bar-stat__label">Mejora promedio al calibrar oferta y compensación</div>
+          </div>
+          <div class="bar-stat">
+            <div class="bar-stat__val">0 inventos</div>
+            <div class="bar-stat__label">Todo opera sobre tu CV Maestro como Fuente de Verdad</div>
+          </div>
+          <div class="bar-stat">
+            <div class="bar-stat__val">USD 29.83</div>
+            <div class="bar-stat__label">Desde /mes en acceso anticipado (8 módulos RUTA)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         01 / COMPARATIVA EDITORIAL + GRÁFICA INTERACTIVA
+         ================================================================== -->
+    <section class="section section--white" id="diagnostico">
+      <div class="container">
+        <div class="section__header reveal">
+          <div>
+            <span class="kicker">01 / LA DIFERENCIA REAL</span>
+            <h2 class="section__title font-display">Por qué unos consiguen 4 entrevistas al mes y otros cero</h2>
+          </div>
+          <p class="section__desc">
+            Aplicar por volumen te desgasta. Conducir tu transición con evidencia, filtro y posicionamiento multiplica tu tasa de respuesta.
+          </p>
+        </div>
+
+        <div class="diff-split">
+          <div class="diff-left reveal">
+            <div class="diff-table">
+              <div class="diff-row diff-row--head">
+                <div>Dimensión</div>
+                <div>Postular a ciegas</div>
+                <div>Conducir con ACT</div>
+              </div>
+
+              <div class="diff-row">
+                <div class="diff-row__dim">Selección de vacantes</div>
+                <div class="diff-row__bad">Enviar el mismo archivo a 150+ puestos sin medir encaje.</div>
+                <div class="diff-row__good"><strong>Match Antrial:</strong> filtras por compatibilidad real antes de invertir horas.</div>
+              </div>
+
+              <div class="diff-row">
+                <div class="diff-row__dim">Veracidad del CV</div>
+                <div class="diff-row__bad">Prompts genéricos que exageran o inventan métricas indefendibles.</div>
+                <div class="diff-row__good"><strong>CV Maestro:</strong> fuente de verdad única con logros verificables.</div>
+              </div>
+
+              <div class="diff-row">
+                <div class="diff-row__dim">Entrevistas y cierre</div>
+                <div class="diff-row__bad">Improvisar respuestas y aceptar la primera oferta por desgaste.</div>
+                <div class="diff-row__good"><strong>STAR + Negociación:</strong> historias calibradas y guion salarial.</div>
+              </div>
+            </div>
+
+            <div class="diff-summary">
+              <div>
+                <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem;">Antrial aporta estructura y criterio; tú conservas el control.</div>
+                <div style="font-size: 0.82rem; color: var(--ink-muted); margin-top: 2px;">3.4× más entrevistas calificadas con 65% menos horas invertidas filtrando.</div>
+              </div>
+              <a href="#simulador" class="btn btn--primary btn--sm" style="flex-shrink: 0;">Probar simulador →</a>
+            </div>
+          </div>
+
+          <div class="chart-box reveal" id="chartBox">
+            <div class="chart-box__photo">
+              <img src="./assets/section-strategy.jpg" alt="Ejecutiva revisando estrategia de carrera con Antrial ACT" />
+            </div>
+            <div class="chart-box__body">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap;">
+                <div>
+                  <span class="kicker kicker--gold">PROGRESIÓN EN 90 DÍAS</span>
+                  <h3 class="font-display" style="font-size: 1.4rem; margin-top: 4px;" id="chartTitle">Mes 3: Cierre de ofertas</h3>
+                </div>
+                <div class="horizon-tabs" role="tablist">
+                  <button class="horizon-btn" data-horizon="m1" role="tab">Mes 1</button>
+                  <button class="horizon-btn" data-horizon="m2" role="tab">Mes 2</button>
+                  <button class="horizon-btn active" data-horizon="m3" role="tab">Mes 3</button>
+                </div>
+              </div>
+
+              <p style="font-size: 0.86rem; color: rgba(255,255,255,0.78);" id="chartNote">
+                Sistema ACT (34% tasa de entrevista) vs. Envío masivo (4%). En el tercer mes llegas con procesos finales y comparación de ofertas.
+              </p>
+
+              <svg viewBox="0 0 320 120" fill="none" aria-label="Progresión de entrevistas en 90 días">
+                <line x1="0" y1="30" x2="320" y2="30" stroke="rgba(255,255,255,0.08)" stroke-dasharray="4 4" />
+                <line x1="0" y1="70" x2="320" y2="70" stroke="rgba(255,255,255,0.08)" stroke-dasharray="4 4" />
+                <line x1="0" y1="106" x2="320" y2="106" stroke="rgba(255,255,255,0.16)" />
+                <path d="M 8 102 Q 130 99, 308 95" stroke="rgba(255,255,255,0.34)" stroke-width="2" stroke-dasharray="4 4" />
+                <path class="chart-line" d="M 8 100 C 80 95, 145 72, 205 45 C 245 26, 280 18, 308 14" stroke="#e5ca95" stroke-width="3" stroke-linecap="round" />
+                <circle id="chartDot" cx="308" cy="14" r="5" fill="#e5ca95" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         02 / MÉTODO RUTA — STEPPER INTERACTIVO
+         ================================================================== -->
+    <section class="section section--navy" id="ruta">
+      <div class="container">
+        <div class="section__header reveal">
+          <div>
+            <span class="kicker kicker--gold">02 / MÉTODO, NO IMPROVISACIÓN</span>
+            <h2 class="section__title font-display">4 etapas claras, 8 módulos conectados</h2>
+          </div>
+          <p class="section__desc">
+            Recorre el método paso a paso. Cada etapa alimenta a la siguiente para que nunca trabajes a ciegas.
+          </p>
+        </div>
+
+        <div class="ruta-stepper reveal">
+          <div class="ruta-rail" role="tablist">
+            <button class="ruta-step-btn active" data-ruta="r" role="tab">
+              <span class="ruta-step-btn__code">R</span>
+              <span>
+                <span class="ruta-step-btn__title">Reencuadra</span>
+                <span class="ruta-step-btn__sub">Perfil profesional + CV Maestro</span>
+              </span>
+            </button>
+
+            <button class="ruta-step-btn" data-ruta="u" role="tab">
+              <span class="ruta-step-btn__code">U</span>
+              <span>
+                <span class="ruta-step-btn__title">Ubica</span>
+                <span class="ruta-step-btn__sub">Motor Match Antrial</span>
+              </span>
+            </button>
+
+            <button class="ruta-step-btn" data-ruta="t" role="tab">
+              <span class="ruta-step-btn__code">T</span>
+              <span>
+                <span class="ruta-step-btn__title">Traza</span>
+                <span class="ruta-step-btn__sub">Kit de Postulación + Networking</span>
+              </span>
+            </button>
+
+            <button class="ruta-step-btn" data-ruta="a" role="tab">
+              <span class="ruta-step-btn__code">A</span>
+              <span>
+                <span class="ruta-step-btn__title">Asegura</span>
+                <span class="ruta-step-btn__sub">Entrevistas STAR + Oferta + Decisión</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="ruta-detail" id="rutaDetail">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         03 / SIMULADOR INTERACTIVO DE ROL
+         ================================================================== -->
+    <section class="section section--paper" id="simulador">
+      <div class="container">
+        <div class="section__header reveal">
+          <div>
+            <span class="kicker">03 / PRUEBA LA LÓGICA DE ACT</span>
+            <h2 class="section__title font-display">Simula cómo analiza ACT un rol objetivo</h2>
+          </div>
+          <p class="section__desc">
+            Elige un perfil objetivo para ver qué produce el sistema a partir de un CV Maestro real.
+          </p>
+        </div>
+
+        <div class="sim-controls reveal">
+          <div class="role-pills" role="tablist">
+            <button class="role-pill active" data-role="ops" role="tab">Director de Operaciones</button>
+            <button class="role-pill" data-role="pm" role="tab">Head of Product</button>
+            <button class="role-pill" data-role="fin" role="tab">VP Finance</button>
+          </div>
+          <span style="font-size: 0.82rem; color: var(--ink-muted);">Incluye los 8 módulos conectados</span>
+        </div>
+
+        <div class="sim-canvas reveal" id="simCanvas">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         04 / CASOS REALES (SPOTLIGHT) + MANIFIESTO
+         ================================================================== -->
+    <section class="section section--white" id="casos">
+      <div class="container">
+        <div class="spotlight reveal">
+          <div class="spotlight__visual">
+            <img src="./assets/section-interview.jpg" alt="Conversación ejecutiva de alto nivel durante entrevista" />
+            <div class="spotlight__badge" id="caseOutcome">Resultado: 2 ofertas cerradas · +24% compensación</div>
+          </div>
+
+          <div>
+            <span class="kicker">04 / TRANSICIONES EN BETA PRIVADA</span>
+            <blockquote class="spotlight__quote" id="caseQuote">
+              "Con Match Antrial dejé de perder semanas en vacantes sin encaje y con el Kit dirigido pasé de cero respuestas a 4 procesos finales en 5 semanas."
+            </blockquote>
+            <div style="font-weight: 700; color: var(--navy);" id="caseAuthor">Mariana G. · Gerente Sr. → Directora de Operaciones</div>
+
+            <div class="case-switcher" role="tablist">
+              <button class="case-btn active" data-case="0" role="tab">
+                <div style="font-weight: 700; font-size: 0.88rem;">Mariana G.</div>
+                <div style="font-size: 0.76rem; opacity: 0.78;">Dir. Operaciones · +24%</div>
+              </button>
+              <button class="case-btn" data-case="1" role="tab">
+                <div style="font-weight: 700; font-size: 0.88rem;">Carlos M.</div>
+                <div style="font-size: 0.76rem; opacity: 0.78;">Head of Product · 48 días</div>
+              </button>
+              <button class="case-btn" data-case="2" role="tab">
+                <div style="font-weight: 700; font-size: 0.88rem;">Sofía R.</div>
+                <div style="font-size: 0.76rem; opacity: 0.78;">VP Finance · +28%</div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="manifesto-grid reveal">
+          <div class="manifesto-col">
+            <h3>ACT es para ti si…</h3>
+            <ul class="bullet-list">
+              <li><span>✓</span> <div>Quieres evaluar qué vacantes valen tu tiempo antes de postular.</div></li>
+              <li><span>✓</span> <div>Buscas adaptar tu CV sin inventar logros ni perder tu voz profesional.</div></li>
+              <li><span>✓</span> <div>Necesitas orden en tu pipeline, networking y preparación de entrevistas.</div></li>
+              <li><span>✓</span> <div>Quieres negociar tu próxima oferta con criterio y números claros.</div></li>
+            </ul>
+          </div>
+
+          <div class="manifesto-col manifesto-col--no">
+            <h3>Lo que ACT NO es</h3>
+            <ul class="bullet-list">
+              <li><span>✕</span> <div>No es un portal de empleo ni una bolsa de vacantes genérica.</div></li>
+              <li><span>✕</span> <div>No es un bot que aplica por ti a cientos de puestos sin filtro.</div></li>
+              <li><span>✕</span> <div>No es una agencia de reclutamiento ni una garantía de contratación.</div></li>
+              <li><span>✓</span> <div>Es un sistema de Career Intelligence para conducir tu transición.</div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         05 / PLANES
+         ================================================================== -->
+    <section class="section section--paper" id="planes">
+      <div class="container">
+        <div class="section__header reveal">
+          <div>
+            <span class="kicker">05 / INVIERTE EN TU SIGUIENTE MOVIMIENTO</span>
+            <h2 class="section__title font-display">No compras una versión reducida. Entras antes.</h2>
+          </div>
+          <p class="section__desc">
+            Los tres planes incluyen los 8 módulos completos de ACT. Solo cambia la duración del acceso y tu ahorro mensual.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <div>
+              <span class="kicker">Flexible</span>
+              <h3 class="font-display" style="font-size: 1.4rem; margin-top: 6px; color: var(--navy);">ACT Mensual</h3>
+              <div class="price-card__amount" style="color: var(--navy);">USD 39</div>
+              <div class="price-card__sub">por mes · cancela cuando quieras</div>
+              <ul class="bullet-list" style="margin-top: 18px;">
+                <li><span>✓</span> <div>Acceso completo a los 8 módulos RUTA</div></li>
+                <li><span>✓</span> <div>CV Maestro como Fuente de Verdad</div></li>
+                <li><span>✓</span> <div>Sin plazos forzosos</div></li>
+              </ul>
+            </div>
+            <a href="https://buy.stripe.com/4gM9AT6Q80wzbB98XIgnK04" target="_blank" rel="noopener noreferrer" class="btn btn--outline" style="width: 100%;">
+              Comenzar por USD 39
+            </a>
+          </article>
+
+          <article class="price-card price-card--featured reveal">
+            <div>
+              <span class="kicker kicker--gold">Recomendado · 3 Meses</span>
+              <h3 class="font-display" style="font-size: 1.4rem; margin-top: 6px;">ACT Trimestral</h3>
+              <div class="price-card__amount">USD 99</div>
+              <div class="price-card__sub">Equivale a USD 33/mes · <strong>Ahorras USD 18</strong></div>
+              <ul class="bullet-list" style="margin-top: 18px; color: rgba(255,255,255,0.84);">
+                <li><span style="color: var(--gold);">✓</span> <div>Todo el sistema completo por 90 días</div></li>
+                <li><span style="color: var(--gold);">✓</span> <div>Horizonte ideal para transición completa</div></li>
+                <li><span style="color: var(--gold);">✓</span> <div>Comparador de ofertas y guion salarial</div></li>
+              </ul>
+            </div>
+            <a href="https://buy.stripe.com/eVq3cv4I04MPgVta1MgnK05" target="_blank" rel="noopener noreferrer" class="btn btn--gold" style="width: 100%;">
+              Elegir 3 meses →
+            </a>
+          </article>
+
+          <article class="price-card reveal">
+            <div>
+              <span class="kicker">Mejor Valor · 6 Meses</span>
+              <h3 class="font-display" style="font-size: 1.4rem; margin-top: 6px; color: var(--navy);">ACT Semestral</h3>
+              <div class="price-card__amount" style="color: var(--navy);">USD 179</div>
+              <div class="price-card__sub">Equivale a USD 29.83/mes · <strong>Ahorras USD 55</strong></div>
+              <ul class="bullet-list" style="margin-top: 18px;">
+                <li><span>✓</span> <div>6 meses de acceso continuo</div></li>
+                <li><span>✓</span> <div>Ideal para búsquedas directivas</div></li>
+                <li><span>✓</span> <div>Tarifa bloqueada de Beta Privada</div></li>
+              </ul>
+            </div>
+            <a href="https://buy.stripe.com/eVq6oH7Uc1AD5cLfm6gnK02" target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="width: 100%;">
+              Elegir 6 meses
+            </a>
+          </article>
+        </div>
+
+        <div class="vip-row reveal">
+          <div>
+            <span class="kicker">Acompañamiento Personal · USD 1,195</span>
+            <h3 class="font-display" style="font-size: 1.45rem; color: var(--navy); margin: 4px 0 6px;">
+              ¿Prefieres acompañamiento 1:1 durante tu transición?
+            </h3>
+            <p style="font-size: 0.9rem; color: var(--ink-muted); max-width: 680px;">
+              Incluye acceso completo a ACT + <strong>8 sesiones individuales</strong>: Diagnóstico, Opciones profesionales, Logros y propuesta, Posicionamiento, Mapa de mercado, Networking, Historias STAR y Oferta/Decisión.
+            </p>
+          </div>
+          <a href="mailto:hola@antrial.mx?subject=Inter%C3%A9s%20en%20ACT%20Acompa%C3%B1ado" class="btn btn--primary" style="flex-shrink: 0;">
+            Agendar conversación →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         06 / PREGUNTAS FRECUENTES
+         ================================================================== -->
+    <section class="section section--white" id="faq">
+      <div class="container">
+        <div class="section__header reveal">
+          <div>
+            <span class="kicker">06 / CON CLARIDAD, DESDE EL INICIO</span>
+            <h2 class="section__title font-display">Antes de tu siguiente paso</h2>
+          </div>
+        </div>
+
+        <div class="faq-grid reveal">
+          <div class="faq-col">
+            <div class="faq-box open">
+              <button class="faq-btn" aria-expanded="true">
+                <span>¿ACT busca vacantes por mí o aplica automáticamente?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-ans">
+                No. ACT no es un bot de envíos masivos ni una bolsa de trabajo. Tú eliges las oportunidades que te interesan y el sistema evalúa tu encaje, prepara tu Kit dirigido y ordena tu seguimiento.
+              </div>
+            </div>
+
+            <div class="faq-box">
+              <button class="faq-btn" aria-expanded="false">
+                <span>¿ACT garantiza que conseguiré entrevistas o una oferta?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-ans">
+                Ningún sistema serio puede garantizar contrataciones porque el mercado depende de múltiples factores. Lo que ACT sí garantiza es estructura, mejor criterio de selección y candidaturas más sólidas.
+              </div>
+            </div>
+
+            <div class="faq-box">
+              <button class="faq-btn" aria-expanded="false">
+                <span>¿Cómo funciona la duración del acceso y la cancelación?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-ans">
+                En el plan Mensual (USD 39/mes) puedes cancelar en cualquier momento sin penalizaciones. Los planes de 3 y 6 meses ofrecen acceso continuo con descuento directo desde el primer día.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-col">
+            <div class="faq-box">
+              <button class="faq-btn" aria-expanded="false">
+                <span>¿La inteligencia artificial puede inventar información en mi CV?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-ans">
+                No. Todo en ACT opera sobre tu CV Maestro como Fuente de Verdad. El sistema reorganiza y enfoca tus logros reales según cada vacante, sin fabricar métricas ni experiencias falsas.
+              </div>
+            </div>
+
+            <div class="faq-box">
+              <button class="faq-btn" aria-expanded="false">
+                <span>¿Necesito estar buscando trabajo activamente?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-ans">
+                No necesariamente. Muchos profesionales usan ACT mientras siguen empleados para estructurar su CV Maestro, explorar su valor de mercado y prepararse antes de dar el salto.
+              </div>
+            </div>
+
+            <div class="faq-box">
+              <button class="faq-btn" aria-expanded="false">
+                <span>¿ACT Career Intelligence incluye sesiones individuales?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-ans">
+                Los planes Mensual, Trimestral y Semestral son 100% plataforma autogestionable. Si deseas sesiones 1:1 con acompañamiento estratégico, puedes elegir ACT Acompañado.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container reveal">
+        <span class="kicker kicker--gold">ACT CAREER INTELLIGENCE</span>
+        <h2 class="font-display">Tu carrera ya comenzó. No tienes que recorrerla sin dirección.</h2>
+        <p style="color: rgba(255,255,255,0.78); max-width: 500px; margin: 0 auto 26px;">
+          Accede hoy a los 8 módulos conectados del Método RUTA desde USD 29.83/mes.
+        </p>
+        <a href="#planes" class="btn btn--gold">Elegir mi plan ahora →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>© 2026 ANTRIAL · ACT Career Intelligence · <a href="mailto:hola@antrial.mx" style="color: var(--gold);">hola@antrial.mx</a></div>
+      <div class="footer__links">
+        <a href="https://act.antrial.mx/privacidad" target="_blank" rel="noopener noreferrer">Privacidad</a>
+        <a href="https://act.antrial.mx/terminos" target="_blank" rel="noopener noreferrer">Términos</a>
+        <a href="mailto:hola@antrial.mx?subject=Contacto">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
