@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://act.antrial.mx/sitemap.xml
+Sitemap: https://antrial.ideasdisruptivas.com/sitemap.xml
